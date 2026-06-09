@@ -1,5 +1,9 @@
 # AI Resume ATS Optimizer
 
+## Live Demo
+
+🔗 [Try the App](https://airesumeatsoptimizer-hbnaxuwwqrenpuvappbgqco.streamlit.app/)
+
 An AI-powered Resume ATS (Applicant Tracking System) Optimizer built using Streamlit and Machine Learning techniques. The application analyzes resumes against job descriptions, calculates a match score, identifies missing skills, and provides personalized learning and project recommendations to improve ATS compatibility.
 
 ## Features
